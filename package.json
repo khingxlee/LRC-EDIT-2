@@ -1,0 +1,7 @@
+{
+  "name": "lrc-editor-windows",
+  "version": "3.2.7",
+  "private": true,
+  "scripts": { "tauri": "tauri", "build": "tauri build --bundles nsis" },
+  "devDependencies": { "@tauri-apps/cli": "^2" }
+}
